@@ -2,7 +2,7 @@ class Sdefq < Formula
   desc "Query macOS AppleScript dictionaries (SDEF) from the command line"
   homepage "https://github.com/benlenarts/sdefq"
   url "https://github.com/benlenarts/sdefq/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "f9b84df9886c421d9a70e5564d0ca382d242b18ce08fcc0e08be61b30247e69f"
+  sha256 "924b95d89c2ef0db169e2d1e02d5c6eb42854f2c5135e884fe4cf5ab670033bc"
   license "ISC"
 
   depends_on :macos
